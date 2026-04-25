@@ -1,0 +1,6 @@
+fastapi → API
+uvicorn → сервер
+scikit-learn → модель (фиксируем версию, чтобы не было warning)
+joblib → сохранение модели
+numpy → работа с массивами
+python-multipart → обязательная зависимость FastAPI
